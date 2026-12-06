@@ -6,7 +6,7 @@
 
 Built for **Shopify / ecommerce stores**, **lead-generation sites** (local services, B2B/SaaS, publishers), and the **independent SEO consultants** who audit them.
 
-- **Free starter tier:** Includes **$1 in live data credits** (no credit card required) — [sign up free](https://app.getnameio.com/sign-up)
+- **Free starter tier:** Includes **1,000 free starter credits** (no credit card required) — [sign up free](https://app.getnameio.com/sign-up)
 - **Zero-login instant check:** See which brands ChatGPT recommends in your niche — [app.getnameio.com/check](https://app.getnameio.com/check)
 - **Self-serve Pro:** **$54/month** (or $499/year) with $15/month in usage credits included — no enterprise sales calls
 - **Hosted MCP endpoint (Streamable HTTP, OAuth 2.1):** `https://app.getnameio.com/mcp`

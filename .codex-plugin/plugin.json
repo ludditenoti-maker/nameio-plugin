@@ -7,6 +7,7 @@
     "url": "https://getnameio.com"
   },
   "homepage": "https://getnameio.com",
+  "repository": "https://github.com/ludditenoti-maker/nameio-plugin",
   "license": "MIT",
   "keywords": [
     "ai-visibility",
